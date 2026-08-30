@@ -1,0 +1,21 @@
+{
+  "name": "TestGit ASP.NET Web Forms",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "mono --version",
+  "terminals": [
+    {
+      "name": "xsp4",
+      "command": "xsp4 --port 8080 --address 0.0.0.0 --nonstop",
+      "description": "Serves the ASP.NET Web Forms app with Mono XSP. Open http://localhost:8080/Test.aspx"
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8080
+    }
+  ]
+}
